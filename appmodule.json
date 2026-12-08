@@ -1,0 +1,55 @@
+{
+  "secureconfig": {
+    "live": {
+      "Is3DSHandle": true
+    },
+    "development": {
+      "Is3DSHandle": true
+    },
+    "test": {
+      "Is3DSHandle": true
+    }
+  },
+  "RNModule": {
+    "live": {
+      "isNetworkOn": true,
+      "isAiNetworkOn": true
+    },
+    "development": {
+      "isNetworkOn": true,
+      "isAiNetworkOn": true
+    },
+    "test": {
+      "isNetworkOn": true,
+      "isAiNetworkOn": true
+    }
+  },
+  "RNAndroidModule": {
+    "live": {
+      "isNetworkOn": true,
+      "isAiNetworkOn": true
+    },
+    "development": {
+      "isNetworkOn": true,
+      "isAiNetworkOn": true
+    },
+    "test": {
+      "isNetworkOn": true,
+      "isAiNetworkOn": true
+    }
+  },
+  "mobileWalletConfig": {
+    "live": {
+      "applepaystatus": true,
+      "gpayStatus": true
+    },
+    "development": {
+      "applepaystatus": true,
+      "gpayStatus": true
+    },
+    "test": {
+      "applepaystatus": true,
+      "gpayStatus": true
+    }
+  }
+}
